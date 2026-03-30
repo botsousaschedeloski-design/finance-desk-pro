@@ -1,0 +1,31 @@
+{
+  "name": "finance-desk-pro",
+  "version": "1.0.0",
+  "description": "Operações de Câmbio Profissional",
+  "private": true,
+  "scripts": {
+    "db:push": "drizzle-kit push --config drizzle.config.ts",
+    "db:studio": "drizzle-kit studio --config drizzle.config.ts",
+    "dev:api": "tsx watch artifacts/api-server/src/app.ts",
+    "dev:web": "cd artifacts/cambio-chat-web && npm run dev",
+    "quick-start": "bash quick-start.sh"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.1",
+    "postgres": "^3.4.4",
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "openai": "^4.57.0",
+    "pino": "^8.17.2",
+    "body-parser": "^1.20.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.26.0",
+    "typescript": "^5.6.0",
+    "tsx": "^4.19.0",
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^22.5.0"
+  }
+}

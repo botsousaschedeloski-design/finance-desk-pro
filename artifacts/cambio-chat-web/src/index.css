@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Custom theme for Finance Desk Pro */
+:root {
+  --color-crimson: #CC0000;
+  --color-crimson-dark: #990000;
+  --color-navy: #0a192f;
+  --color-navy-light: #112240;
+}
+
+/* Glassmorphism utilities */
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-strong {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+}
+
+/* Base styles */
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Selection */
+::selection {
+  background: rgba(204, 0, 0, 0.3);
+}
+
+/* Gradient backgrounds */
+.bg-crimson-gradient {
+  background: linear-gradient(135deg, var(--color-crimson), var(--color-crimson-dark));
+}
+
+.bg-navy-gradient {
+  background: linear-gradient(135deg, var(--color-navy), var(--color-navy-light));
+}
